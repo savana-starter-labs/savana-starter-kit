@@ -1,0 +1,20 @@
+[
+  {
+    "id": "oficinas",
+    "titulo": "Programa de oficinas de cerâmica",
+    "url": "https://example.org/oficinas",
+    "trecho": "No exemplo fictício, as oficinas de cerâmica recebem iniciantes aos sábados."
+  },
+  {
+    "id": "materiais",
+    "titulo": "Materiais da oficina de cerâmica",
+    "url": "https://example.org/materiais",
+    "trecho": "No exemplo fictício, a argila e as ferramentas são fornecidas durante a oficina."
+  },
+  {
+    "id": "biblioteca",
+    "titulo": "Agenda de leitura",
+    "url": "https://example.org/biblioteca",
+    "trecho": "No exemplo fictício, a biblioteca organiza rodas de leitura aos domingos."
+  }
+]
